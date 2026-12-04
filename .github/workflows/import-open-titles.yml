@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - '.github/workflows/import-open-titles.yml'
+      - 'scripts/import_open_titles.py'
 permissions:
   contents: write
 jobs:
