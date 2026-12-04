@@ -1341,6 +1341,13 @@
       "source": "manual-seed",
       "verified": false
     },
+    "57181": {
+      "title": "푸른 상자",
+      "aliases": [],
+      "query": "Ao no Hako",
+      "source": "curated-title-match",
+      "verified": false
+    },
     "57334": {
       "title": "단다단",
       "aliases": [],
@@ -1351,6 +1358,826 @@
       "title": "나 혼자만 레벨업 2기",
       "aliases": [],
       "source": "existing-local"
+    },
+    "59978": {
+      "title": "장송의 프리렌 2기",
+      "aliases": [],
+      "query": "Sousou no Frieren 2nd Season",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    "61323": {
+      "title": "푸른 상자 2기",
+      "aliases": [],
+      "query": "Ao no Hako Season 2",
+      "source": "curated-title-match",
+      "verified": false
     }
-  }
+  },
+  "recentTitles": [
+    {
+      "year": 2024,
+      "title": "푸른 상자",
+      "romaji": "Ao no Hako",
+      "english": "Blue Box",
+      "malId": 57181,
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2024,
+      "title": "패배 히로인이 너무 많아!",
+      "romaji": "Make Heroine ga Oosugiru!",
+      "english": "Makeine: Too Many Losing Heroines!",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2024,
+      "title": "지. -지구의 운동에 대하여-",
+      "romaji": "Chi. Chikyuu no Undou ni Tsuite",
+      "english": "Orb: On the Movements of the Earth",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2024,
+      "title": "윈드 브레이커",
+      "romaji": "Wind Breaker",
+      "english": "Wind Breaker",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2024,
+      "title": "괴수 8호",
+      "romaji": "Kaijuu 8-gou",
+      "english": "Kaiju No. 8",
+      "malId": 52588,
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2024,
+      "title": "도망을 잘 치는 도련님",
+      "romaji": "Nige Jouzu no Wakagimi",
+      "english": "The Elusive Samurai",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2024,
+      "title": "의매생활",
+      "romaji": "Gimai Seikatsu",
+      "english": "Days with My Stepsister",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2024,
+      "title": "소시민 시리즈",
+      "romaji": "Shoushimin Series",
+      "english": "Shoshimin: How to Become Ordinary",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2024,
+      "title": "걸즈 밴드 크라이",
+      "romaji": "Girls Band Cry",
+      "english": "Girls Band Cry",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2024,
+      "title": "밤의 해파리는 헤엄칠 수 없어",
+      "romaji": "Yoru no Kurage wa Oyogenai",
+      "english": "Jellyfish Can't Swim in the Night",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2024,
+      "title": "울려라! 유포니엄 3",
+      "romaji": "Hibike! Euphonium 3",
+      "english": "Sound! Euphonium 3",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2024,
+      "title": "늑대와 향신료 MERCHANT MEETS THE WISE WOLF",
+      "romaji": "Ookami to Koushinryou: Merchant Meets the Wise Wolf",
+      "english": "Spice and Wolf: Merchant Meets the Wise Wolf",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2024,
+      "title": "유루캠△ 3기",
+      "romaji": "Yuru Camp△ Season 3",
+      "english": "Laid-Back Camp Season 3",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2024,
+      "title": "요자쿠라 일가의 대작전",
+      "romaji": "Yozakura-san Chi no Daisakusen",
+      "english": "Mission: Yozakura Family",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2024,
+      "title": "전생 귀족, 감정 스킬로 성공하다",
+      "romaji": "Tensei Kizoku, Kantei Skill de Nariagaru",
+      "english": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2024,
+      "title": "사사키와 피짱",
+      "romaji": "Sasaki to Pii-chan",
+      "english": "Sasaki and Peeps",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2024,
+      "title": "치유마법의 잘못된 사용법",
+      "romaji": "Chiyu Mahou no Machigatta Tsukaikata",
+      "english": "The Wrong Way to Use Healing Magic",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2024,
+      "title": "즉사 치트가 너무 최강이라 이세계 녀석들이 전혀 상대가 되지 않습니다만.",
+      "romaji": "Sokushi Cheat ga Saikyou sugite, Isekai no Yatsura ga Marude Aite ni Naranai n desu ga.",
+      "english": "My Instant Death Ability Is So Overpowered",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2024,
+      "title": "마법소녀를 동경해서",
+      "romaji": "Mahou Shoujo ni Akogarete",
+      "english": "Gushing over Magical Girls",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2024,
+      "title": "내 마음의 위험한 녀석 2기",
+      "romaji": "Boku no Kokoro no Yabai Yatsu 2nd Season",
+      "english": "The Dangers in My Heart Season 2",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2024,
+      "title": "실력지상주의 교실에 3기",
+      "romaji": "Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e 3rd Season",
+      "english": "Classroom of the Elite III",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2024,
+      "title": "메탈릭 루쥬",
+      "romaji": "Metallic Rouge",
+      "english": "Metallic Rouge",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2024,
+      "title": "외과의사 엘리제",
+      "romaji": "Gekai Elise",
+      "english": "Doctor Elise: The Royal Lady with the Lamp",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2024,
+      "title": "손끝과 연연",
+      "romaji": "Yubisaki to Renren",
+      "english": "A Sign of Affection",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2024,
+      "title": "공주님 고문의 시간입니다",
+      "romaji": "Hime-sama Goumon no Jikan desu",
+      "english": "'Tis Time for Torture, Princess",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2024,
+      "title": "마녀와 야수",
+      "romaji": "Majo to Yajuu",
+      "english": "The Witch and the Beast",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2024,
+      "title": "마왕 2099",
+      "romaji": "Maou 2099",
+      "english": "Demon Lord 2099",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2024,
+      "title": "란마 1/2",
+      "romaji": "Ranma ½ (2024)",
+      "english": "Ranma 1/2 (2024)",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2024,
+      "title": "드래곤볼 다이마",
+      "romaji": "Dragon Ball Daima",
+      "english": "Dragon Ball Daima",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2024,
+      "title": "블리치 천년혈전 편 -상극담-",
+      "romaji": "Bleach: Sennen Kessen-hen - Soukoku-tan",
+      "english": "Bleach: Thousand-Year Blood War - The Conflict",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2024,
+      "title": "블루 록 VS. U-20 JAPAN",
+      "romaji": "Blue Lock vs. U-20 Japan",
+      "english": "Blue Lock vs. U-20 Japan",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2024,
+      "title": "여신의 카페테라스 2기",
+      "romaji": "Megami no Café Terrace 2nd Season",
+      "english": "The Café Terrace and Its Goddesses Season 2",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2024,
+      "title": "2.5차원의 유혹",
+      "romaji": "2.5-jigen no Ririsa",
+      "english": "2.5 Dimensional Seduction",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2024,
+      "title": "VTuber인데 방송 끄는 걸 깜빡했더니 전설이 되어있었다",
+      "romaji": "VTuber Nandaga Haishin Kiri Wasuretara Densetsu ni Natteta",
+      "english": "VTuber Legend: How I Went Viral after Forgetting to Turn Off My Stream",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2024,
+      "title": "이세계 실격",
+      "romaji": "Isekai Shikkaku",
+      "english": "No Longer Allowed in Another World",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2024,
+      "title": "룩백",
+      "romaji": "Look Back",
+      "english": "Look Back",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2024,
+      "title": "극장판 하이큐!! 쓰레기장의 결전",
+      "romaji": "Haikyuu!! Gomi Suteba no Kessen",
+      "english": "Haikyu!! The Dumpster Battle",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2024,
+      "title": "극장판 오버로드 성왕국편",
+      "romaji": "Overlord Movie 3: Sei Oukoku-hen",
+      "english": "Overlord: The Sacred Kingdom",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2024,
+      "title": "모노가타리 시리즈 오프 & 몬스터 시즌",
+      "romaji": "Monogatari Series: Off & Monster Season",
+      "english": "Monogatari Series: Off & Monster Season",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "title": "약사의 혼잣말 2기",
+      "romaji": "Kusuriya no Hitorigoto 2nd Season",
+      "english": "The Apothecary Diaries Season 2",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "title": "단다단 2기",
+      "romaji": "Dandadan 2nd Season",
+      "english": "DAN DA DAN Season 2",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "title": "사카모토 데이즈",
+      "romaji": "Sakamoto Days",
+      "english": "Sakamoto Days",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "title": "사카모토 데이즈 2쿨",
+      "romaji": "Sakamoto Days Part 2",
+      "english": "Sakamoto Days Part 2",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "title": "타코피의 원죄",
+      "romaji": "Takopii no Genzai",
+      "english": "Takopi's Original Sin",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "title": "향기로운 꽃은 늠름하게 핀다",
+      "romaji": "Kaoru Hana wa Rin to Saku",
+      "english": "The Fragrant Flower Blooms with Dignity",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "title": "그 비스크 돌은 사랑을 한다 2기",
+      "romaji": "Sono Bisque Doll wa Koi wo Suru Season 2",
+      "english": "My Dress-Up Darling Season 2",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "title": "윈드 브레이커 2기",
+      "romaji": "Wind Breaker Season 2",
+      "english": "Wind Breaker Season 2",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "title": "소시민 시리즈 2기",
+      "romaji": "Shoushimin Series 2nd Season",
+      "english": "Shoshimin: How to Become Ordinary Season 2",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "title": "지옥선생 누베",
+      "romaji": "Jigoku Sensei Nube (2025)",
+      "english": "Hell Teacher: Jigoku Sensei Nube",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "title": "도원암귀",
+      "romaji": "Tougen Anki",
+      "english": "Tougen Anki",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "title": "괴수 8호 2기",
+      "romaji": "Kaijuu 8-gou 2nd Season",
+      "english": "Kaiju No. 8 Season 2",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "title": "기동전사 Gundam GQuuuuuuX",
+      "romaji": "Kidou Senshi Gundam GQuuuuuuX",
+      "english": "Mobile Suit Gundam GQuuuuuuX",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "title": "불꽃 소방대 3기",
+      "romaji": "Enen no Shouboutai: San no Shou",
+      "english": "Fire Force Season 3",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "title": "위치 워치",
+      "romaji": "Witch Watch",
+      "english": "Witch Watch",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "title": "라자루스",
+      "romaji": "Lazarus",
+      "english": "Lazarus",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "title": "전대대실격 2기",
+      "romaji": "Sentai Daishikkaku 2nd Season",
+      "english": "Go! Go! Loser Ranger! Season 2",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "title": "투 비 히어로 X",
+      "romaji": "Tu Bian Yingxiong X",
+      "english": "To Be Hero X",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "title": "아포칼립스 호텔",
+      "romaji": "Apocalypse Hotel",
+      "english": "Apocalypse Hotel",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "title": "메달리스트",
+      "romaji": "Medalist",
+      "english": "Medalist",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "title": "아메쿠 타카오의 추리 카르테",
+      "romaji": "Ameku Takao no Suiri Karte",
+      "english": "Ameku M.D.: Doctor Detective",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "title": "전수.",
+      "romaji": "Zenshuu.",
+      "english": "Zenshu",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "title": "흑집사 녹색의 마녀 편",
+      "romaji": "Kuroshitsuji: Midori no Majo-hen",
+      "english": "Black Butler: Emerald Witch Arc",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "title": "청춘 돼지는 산타클로스의 꿈을 꾸지 않는다",
+      "romaji": "Seishun Buta Yarou wa Santa Claus no Yume wo Minai",
+      "english": "Rascal Does Not Dream of Santa Claus",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "title": "터무니없는 스킬로 이세계 방랑 밥 2기",
+      "romaji": "Tondemo Skill de Isekai Hourou Meshi 2",
+      "english": "Campfire Cooking in Another World with My Absurd Skill Season 2",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "title": "닥터 스톤 사이언스 퓨처",
+      "romaji": "Dr. Stone: Science Future",
+      "english": "Dr. Stone: Science Future",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "title": "닥터 스톤 사이언스 퓨처 2쿨",
+      "romaji": "Dr. Stone: Science Future Part 2",
+      "english": "Dr. Stone: Science Future Part 2",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "title": "극장판 체인소 맨: 레제편",
+      "romaji": "Chainsaw Man Movie: Reze-hen",
+      "english": "Chainsaw Man – The Movie: Reze Arc",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "title": "귀멸의 칼날 무한성편",
+      "romaji": "Kimetsu no Yaiba Movie: Mugenjou-hen",
+      "english": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "title": "나의 히어로 아카데미아 파이널 시즌",
+      "romaji": "Boku no Hero Academia: Final Season",
+      "english": "My Hero Academia Final Season",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "title": "스파이 패밀리 3기",
+      "romaji": "Spy x Family Season 3",
+      "english": "Spy x Family Season 3",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "title": "란마 1/2 2기",
+      "romaji": "Ranma ½ (2024) 2nd Season",
+      "english": "Ranma 1/2 Season 2",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "title": "치토세 군은 라무네 병 속에",
+      "romaji": "Chitose-kun wa Ramune Bin no Naka",
+      "english": "Chitose Is in the Ramune Bottle",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "title": "가라오케 가자!",
+      "romaji": "Karaoke Iko!",
+      "english": "Let's Go Karaoke!",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "title": "히카루가 죽은 여름",
+      "romaji": "Hikaru ga Shinda Natsu",
+      "english": "The Summer Hikaru Died",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "title": "비와 너와",
+      "romaji": "Ame to Kimi to",
+      "english": "With You and the Rain",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "title": "호텔 인휴먼즈",
+      "romaji": "Hotel Inhumans",
+      "english": "Hotel Inhumans",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2026,
+      "title": "장송의 프리렌 2기",
+      "romaji": "Sousou no Frieren 2nd Season",
+      "english": "Frieren: Beyond Journey’s End Season 2",
+      "malId": 59978,
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2026,
+      "title": "푸른 상자 2기",
+      "romaji": "Ao no Hako Season 2",
+      "english": "Blue Box Season 2",
+      "malId": 61323,
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2026,
+      "title": "주술회전 3기 사멸회유 전편",
+      "romaji": "Jujutsu Kaisen: Shimetsu Kaiyuu - Zenpen",
+      "english": "JUJUTSU KAISEN Season 3: The Culling Game Part 1",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2026,
+      "title": "최애의 아이 3기",
+      "romaji": "Oshi no Ko 3rd Season",
+      "english": "OSHI NO KO Season 3",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2026,
+      "title": "지옥락 2기",
+      "romaji": "Jigokuraku 2nd Season",
+      "english": "Hell’s Paradise Season 2",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2026,
+      "title": "불꽃 소방대 3기 2쿨",
+      "romaji": "Enen no Shouboutai: San no Shou Part 2",
+      "english": "Fire Force Season 3 Part 2",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2026,
+      "title": "용사형에 처함",
+      "romaji": "Yuusha-kei ni Shosu: Choubatsu Yuusha 9004-tai Keimu Kiroku",
+      "english": "Sentenced to Be a Hero",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2026,
+      "title": "정반대의 너와 나",
+      "romaji": "Seihantai na Kimi to Boku",
+      "english": "You and I Are Polar Opposites",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2026,
+      "title": "페이트/스트레인지 페이크",
+      "romaji": "Fate/strange Fake",
+      "english": "Fate/strange Fake",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2026,
+      "title": "스틸 볼 런 죠죠의 기묘한 모험",
+      "romaji": "Steel Ball Run: JoJo no Kimyou na Bouken",
+      "english": "STEEL BALL RUN JoJo's Bizarre Adventure",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2026,
+      "title": "초 카구야 공주!",
+      "romaji": "Chou Kaguya-hime!",
+      "english": "Cosmic Princess Kaguya!",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2026,
+      "title": "약사의 혼잣말 3기",
+      "romaji": "Kusuriya no Hitorigoto 3rd Season",
+      "english": "The Apothecary Diaries Season 3",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2026,
+      "title": "도쿄 리벤저스 삼천전쟁편",
+      "romaji": "Tokyo Revengers: Santen Sensou-hen",
+      "english": "Tokyo Revengers: War of the Three Titans",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2026,
+      "title": "블랙 클로버 2기",
+      "romaji": "Black Clover 2nd Season",
+      "english": "Black Clover Season 2",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2026,
+      "title": "아오아시 2기",
+      "romaji": "Ao Ashi 2nd Season",
+      "english": "Aoashi Season 2",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2026,
+      "title": "란마 1/2 3기",
+      "romaji": "Ranma ½ (2024) 3rd Season",
+      "english": "Ranma 1/2 Season 3",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2026,
+      "title": "얼음 성벽",
+      "romaji": "Koori no Jouheki",
+      "english": "The Ramparts of Ice",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2026,
+      "title": "메달리스트 2기",
+      "romaji": "Medalist 2nd Season",
+      "english": "Medalist Season 2",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2026,
+      "title": "Re:제로부터 시작하는 이세계 생활 4기",
+      "romaji": "Re:Zero kara Hajimeru Isekai Seikatsu 4th Season",
+      "english": "Re:ZERO -Starting Life in Another World- Season 4",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2026,
+      "title": "전생했더니 슬라임이었던 건에 대하여 4기",
+      "romaji": "Tensei shitara Slime Datta Ken 4th Season",
+      "english": "That Time I Got Reincarnated as a Slime Season 4",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2026,
+      "title": "전생했더니 검이었습니다 2기",
+      "romaji": "Tensei shitara Ken deshita 2nd Season",
+      "english": "Reincarnated as a Sword Season 2",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2026,
+      "title": "사사키와 피짱 2기",
+      "romaji": "Sasaki to Pii-chan 2nd Season",
+      "english": "Sasaki and Peeps Season 2",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2026,
+      "title": "탐정은 이미 죽었다 2기",
+      "romaji": "Tantei wa Mou, Shindeiru. Season 2",
+      "english": "The Detective Is Already Dead Season 2",
+      "source": "curated-title-match",
+      "verified": false
+    },
+    {
+      "year": 2026,
+      "title": "마법기사 레이어스",
+      "romaji": "Magic Knight Rayearth (2026)",
+      "english": "Magic Knight Rayearth (2026)",
+      "source": "curated-title-match",
+      "verified": false
+    }
+  ]
 }
