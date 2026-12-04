@@ -1,0 +1,1356 @@
+{
+  "schema": 1,
+  "description": "Korean title seed dictionary keyed by MyAnimeList anime ID. Existing aliases and manually curated provisional titles; not a verified licensing catalog.",
+  "entries": {
+    "1": {
+      "title": "카우보이 비밥",
+      "aliases": [],
+      "query": "Cowboy Bebop",
+      "source": "existing-local"
+    },
+    "19": {
+      "title": "몬스터",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "20": {
+      "title": "나루토",
+      "aliases": [],
+      "query": "Naruto",
+      "source": "existing-local"
+    },
+    "21": {
+      "title": "원피스",
+      "aliases": [],
+      "query": "One Piece",
+      "source": "existing-local"
+    },
+    "30": {
+      "title": "에반게리온",
+      "aliases": [],
+      "query": "Neon Genesis Evangelion",
+      "source": "existing-local"
+    },
+    "32": {
+      "title": "엔드 오브 에반게리온",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "44": {
+      "title": "바람의 검심",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "45": {
+      "title": "바람의 검심 추억편",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "121": {
+      "title": "강철의 연금술사",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "164": {
+      "title": "모노노케 히메",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "199": {
+      "title": "센과 치히로의 행방불명",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "223": {
+      "title": "드래곤볼",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "269": {
+      "title": "블리치",
+      "aliases": [],
+      "query": "Bleach",
+      "source": "existing-local"
+    },
+    "431": {
+      "title": "하울의 움직이는 성",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "512": {
+      "title": "마녀 배달부 키키",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "513": {
+      "title": "천공의 성 라퓨타",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "523": {
+      "title": "이웃집 토토로",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "572": {
+      "title": "바람계곡의 나우시카",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "578": {
+      "title": "반딧불이의 묘",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "813": {
+      "title": "드래곤볼 Z",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "918": {
+      "title": "은혼",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "1535": {
+      "title": "데스노트",
+      "aliases": [],
+      "query": "Death Note",
+      "source": "existing-local"
+    },
+    "1575": {
+      "title": "코드 기어스",
+      "aliases": [],
+      "query": "Code Geass",
+      "source": "existing-local"
+    },
+    "1735": {
+      "title": "나루토 질풍전",
+      "aliases": [],
+      "source": "existing-local"
+    },
+    "2001": {
+      "title": "천원돌파 그렌라간",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "2167": {
+      "title": "클라나드",
+      "aliases": [],
+      "query": "Clannad",
+      "source": "existing-local"
+    },
+    "2251": {
+      "title": "바카노!",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "2759": {
+      "title": "에반게리온: 서",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "2904": {
+      "title": "코드 기어스 반역의 를르슈 R2",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "3784": {
+      "title": "에반게리온: 파",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "3785": {
+      "title": "에반게리온: Q",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "3786": {
+      "title": "신 에반게리온 극장판",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "4181": {
+      "title": "클라나드 애프터 스토리",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "4224": {
+      "title": "토라도라",
+      "aliases": [],
+      "query": "Toradora",
+      "source": "existing-local"
+    },
+    "5081": {
+      "title": "모노가타리 시리즈",
+      "aliases": [],
+      "query": "Bakemonogatari",
+      "source": "existing-local"
+    },
+    "5114": {
+      "title": "강철의 연금술사 BROTHERHOOD",
+      "aliases": [],
+      "query": "Fullmetal Alchemist Brotherhood",
+      "source": "existing-local"
+    },
+    "5680": {
+      "title": "케이온!",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "5681": {
+      "title": "서머 워즈",
+      "aliases": [],
+      "query": "Summer Wars",
+      "source": "existing-local"
+    },
+    "6746": {
+      "title": "듀라라라!!",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "7791": {
+      "title": "케이온!!",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "8769": {
+      "title": "내 여동생이 이렇게 귀여울 리가 없어",
+      "aliases": [],
+      "query": "Ore no Imouto ga Konnani Kawaii Wake ga Nai",
+      "source": "existing-local"
+    },
+    "9253": {
+      "title": "슈타인즈 게이트",
+      "aliases": [],
+      "query": "Steins;Gate",
+      "source": "existing-local"
+    },
+    "9617": {
+      "title": "극장판 케이온!",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "9969": {
+      "title": "은혼'",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "10162": {
+      "title": "토끼 드롭스",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "11061": {
+      "title": "헌터×헌터",
+      "aliases": [],
+      "query": "Hunter x Hunter 2011",
+      "source": "existing-local"
+    },
+    "11577": {
+      "title": "극장판 슈타인즈 게이트 부하영역의 데자뷰",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "11597": {
+      "title": "니세모노가타리",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "11757": {
+      "title": "소드 아트 온라인",
+      "aliases": [],
+      "query": "Sword Art Online",
+      "source": "existing-local"
+    },
+    "12031": {
+      "title": "킹덤",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "12189": {
+      "title": "빙과",
+      "aliases": [],
+      "query": "Hyouka",
+      "source": "existing-local"
+    },
+    "13601": {
+      "title": "사이코패스",
+      "aliases": [],
+      "query": "Psycho-Pass",
+      "source": "existing-local"
+    },
+    "13659": {
+      "title": "내 여동생이 이렇게 귀여울 리가 없어 2기",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "13759": {
+      "title": "사쿠라장의 애완 그녀",
+      "aliases": [],
+      "query": "Sakurasou no Pet na Kanojo",
+      "source": "existing-local"
+    },
+    "14741": {
+      "title": "중2병이라도 사랑이 하고 싶어",
+      "aliases": [],
+      "query": "Chuunibyou demo Koi ga Shitai",
+      "source": "existing-local"
+    },
+    "14749": {
+      "title": "내 여자친구와 소꿉친구가 완전 수라장",
+      "aliases": [],
+      "query": "Ore no Kanojo to Osananajimi ga Shuraba Sugiru",
+      "source": "existing-local"
+    },
+    "14813": {
+      "title": "역시 내 청춘 러브코메디는 잘못됐다",
+      "aliases": [
+        "내청코"
+      ],
+      "query": "Yahari Ore no Seishun Love Comedy wa Machigatteiru",
+      "source": "existing-local"
+    },
+    "15051": {
+      "title": "러브 라이브!",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "15335": {
+      "title": "은혼' 연장전",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "15583": {
+      "title": "데이트 어 라이브",
+      "aliases": [],
+      "query": "Date A Live",
+      "source": "existing-local"
+    },
+    "15689": {
+      "title": "네코모노가타리 (흑)",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "15809": {
+      "title": "알바 뛰는 마왕님!",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "16498": {
+      "title": "진격의 거인",
+      "aliases": [
+        "진격의 거인 1기"
+      ],
+      "query": "Shingeki no Kyojin",
+      "source": "existing-local"
+    },
+    "16782": {
+      "title": "언어의 정원",
+      "aliases": [],
+      "query": "Kotonoha no Niwa",
+      "source": "existing-local"
+    },
+    "17074": {
+      "title": "모노가타리 시리즈 세컨드 시즌",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "17265": {
+      "title": "로그 호라이즌",
+      "aliases": [],
+      "query": "Log Horizon",
+      "source": "existing-local"
+    },
+    "17389": {
+      "title": "킹덤 2기",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "18671": {
+      "title": "중2병이라도 사랑이 하고 싶어! 연",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "18689": {
+      "title": "다이아몬드 에이스",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "18897": {
+      "title": "니세코이",
+      "aliases": [],
+      "query": "Nisekoi",
+      "source": "existing-local"
+    },
+    "19111": {
+      "title": "러브 라이브! 2기",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "19163": {
+      "title": "데이트 어 라이브 II",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "19815": {
+      "title": "노 게임 노 라이프",
+      "aliases": [],
+      "query": "No Game No Life",
+      "source": "existing-local"
+    },
+    "20583": {
+      "title": "하이큐",
+      "aliases": [],
+      "query": "Haikyuu",
+      "source": "existing-local"
+    },
+    "21855": {
+      "title": "하나모노가타리",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "21881": {
+      "title": "소드 아트 온라인 II",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "22147": {
+      "title": "아마기 브릴리언트 파크",
+      "aliases": [],
+      "query": "Amagi Brilliant Park",
+      "source": "existing-local"
+    },
+    "22199": {
+      "title": "아카메가 벤다!",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "22319": {
+      "title": "도쿄 구울",
+      "aliases": [],
+      "query": "Tokyo Ghoul",
+      "source": "existing-local"
+    },
+    "22535": {
+      "title": "기생수",
+      "aliases": [],
+      "query": "Kiseijuu Sei no Kakuritsu",
+      "source": "existing-local"
+    },
+    "23273": {
+      "title": "4월은 너의 거짓말",
+      "aliases": [],
+      "query": "Shigatsu wa Kimi no Uso",
+      "source": "existing-local"
+    },
+    "23277": {
+      "title": "시원찮은 그녀를 위한 육성방법",
+      "aliases": [
+        "사에카노"
+      ],
+      "query": "Saenai Heroine no Sodatekata",
+      "source": "existing-local"
+    },
+    "23281": {
+      "title": "사이코패스 2",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "23283": {
+      "title": "잔향의 테러",
+      "aliases": [],
+      "query": "Zankyou no Terror",
+      "source": "existing-local"
+    },
+    "23289": {
+      "title": "월간순정 노자키 군",
+      "aliases": [],
+      "query": "Gekkan Shoujo Nozaki-kun",
+      "source": "existing-local"
+    },
+    "23321": {
+      "title": "로그 호라이즌 2기",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "23333": {
+      "title": "하이큐!! 세컨드 시즌",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "23755": {
+      "title": "일곱 개의 대죄",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "23847": {
+      "title": "역시 내 청춘 러브코메디는 잘못됐다. 속",
+      "aliases": [],
+      "source": "existing-local"
+    },
+    "24765": {
+      "title": "학교생활",
+      "aliases": [],
+      "query": "Gakkougurashi",
+      "source": "existing-local"
+    },
+    "24833": {
+      "title": "암살교실",
+      "aliases": [],
+      "query": "Ansatsu Kyoushitsu",
+      "source": "existing-local"
+    },
+    "25777": {
+      "title": "진격의 거인 2기",
+      "aliases": [],
+      "source": "existing-local"
+    },
+    "27787": {
+      "title": "니세코이:",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "27899": {
+      "title": "도쿄 구울 √A",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "28025": {
+      "title": "츠키모노가타리",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "28171": {
+      "title": "식극의 소마",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "28825": {
+      "title": "건어물 여동생 우마루짱",
+      "aliases": [
+        "우마루짱"
+      ],
+      "query": "Himouto Umaru-chan",
+      "source": "existing-local"
+    },
+    "28851": {
+      "title": "목소리의 형태",
+      "aliases": [],
+      "query": "Koe no Katachi",
+      "source": "existing-local"
+    },
+    "28977": {
+      "title": "은혼°",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "29803": {
+      "title": "오버로드",
+      "aliases": [],
+      "query": "Overlord",
+      "source": "existing-local"
+    },
+    "30276": {
+      "title": "원펀맨",
+      "aliases": [],
+      "query": "One Punch Man",
+      "source": "existing-local"
+    },
+    "30484": {
+      "title": "슈타인즈 게이트 제로",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "30654": {
+      "title": "암살교실 2기",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "30694": {
+      "title": "드래곤볼 슈퍼",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "30727": {
+      "title": "시원찮은 그녀를 위한 육성방법 ♭",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "31043": {
+      "title": "나의 히어로 아카데미아",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "31181": {
+      "title": "오와리모노가타리",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "31240": {
+      "title": "Re:제로부터 시작하는 이세계 생활",
+      "aliases": [
+        "리제로"
+      ],
+      "query": "Re:Zero kara Hajimeru Isekai Seikatsu",
+      "source": "existing-local"
+    },
+    "31765": {
+      "title": "극장판 소드 아트 온라인 -오디널 스케일-",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "32182": {
+      "title": "모브사이코 100",
+      "aliases": [],
+      "source": "existing-local"
+    },
+    "32268": {
+      "title": "코요미모노가타리",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "32281": {
+      "title": "너의 이름은",
+      "aliases": [],
+      "query": "Kimi no Na wa",
+      "source": "existing-local"
+    },
+    "32935": {
+      "title": "하이큐!! 카라스노 고교 VS 시라토리자와 학원 고교",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "33352": {
+      "title": "바이올렛 에버가든",
+      "aliases": [],
+      "query": "Violet Evergarden",
+      "source": "existing-local"
+    },
+    "33486": {
+      "title": "나의 히어로 아카데미아 2기",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "34096": {
+      "title": "은혼.",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "34134": {
+      "title": "원펀맨 2기",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "34577": {
+      "title": "일곱 개의 대죄 계명의 부활",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "34599": {
+      "title": "메이드 인 어비스",
+      "aliases": [],
+      "query": "Made in Abyss",
+      "source": "existing-local"
+    },
+    "35073": {
+      "title": "오버로드 II",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "35247": {
+      "title": "오와리모노가타리 세컨드 시즌",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "35376": {
+      "title": "건어물 여동생! 우마루짱 R",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "35507": {
+      "title": "어서 오세요 실력지상주의 교실에",
+      "aliases": [],
+      "query": "Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e",
+      "source": "existing-local"
+    },
+    "35760": {
+      "title": "진격의 거인 3기 Part 1",
+      "aliases": [],
+      "source": "existing-local"
+    },
+    "35788": {
+      "title": "식극의 소마 세 번째 접시",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "35843": {
+      "title": "은혼. 은빛 영혼 편",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "36286": {
+      "title": "Re:제로부터 시작하는 이세계 생활 Memory Snow",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "36456": {
+      "title": "나의 히어로 아카데미아 3기",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "36474": {
+      "title": "소드 아트 온라인 앨리시제이션",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "36511": {
+      "title": "도쿄 구울:re",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "36633": {
+      "title": "데이트 어 라이브 III",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "36862": {
+      "title": "메이드 인 어비스 깊은 영혼의 여명",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "36885": {
+      "title": "시원찮은 그녀를 위한 육성방법 Fine",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "36949": {
+      "title": "식극의 소마 세 번째 접시 토오츠키 열차 편",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "36999": {
+      "title": "속 오와리모노가타리",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "37430": {
+      "title": "전생했더니 슬라임이었던 건에 대하여",
+      "aliases": [
+        "전생슬"
+      ],
+      "query": "Tensei shitara Slime Datta Ken",
+      "source": "existing-local"
+    },
+    "37450": {
+      "title": "청춘 돼지 시리즈",
+      "aliases": [
+        "청춘 돼지"
+      ],
+      "query": "Seishun Buta Yarou wa Bunny Girl Senpai no Yume wo Minai",
+      "source": "existing-local"
+    },
+    "37491": {
+      "title": "은혼. 은빛 영혼 편 2쿨",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "37510": {
+      "title": "모브사이코 100 2기",
+      "aliases": [],
+      "source": "existing-local"
+    },
+    "37521": {
+      "title": "빈란드 사가",
+      "aliases": [],
+      "query": "Vinland Saga",
+      "source": "existing-local"
+    },
+    "37675": {
+      "title": "오버로드 III",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "37779": {
+      "title": "약속의 네버랜드",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "37799": {
+      "title": "도쿄 구울:re 2기",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "37999": {
+      "title": "카구야 님은 고백받고 싶어",
+      "aliases": [],
+      "query": "Kaguya-sama wa Kokurasetai",
+      "source": "existing-local"
+    },
+    "38000": {
+      "title": "귀멸의 칼날",
+      "aliases": [],
+      "query": "Kimetsu no Yaiba",
+      "source": "existing-local"
+    },
+    "38329": {
+      "title": "청춘 돼지는 꿈꾸는 소녀의 꿈을 꾸지 않는다",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "38408": {
+      "title": "나의 히어로 아카데미아 4기",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "38414": {
+      "title": "Re:제로부터 시작하는 이세계 생활 2기",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "38524": {
+      "title": "진격의 거인 3기 Part 2",
+      "aliases": [],
+      "source": "existing-local"
+    },
+    "38691": {
+      "title": "닥터 스톤",
+      "aliases": [],
+      "query": "Dr. Stone",
+      "source": "existing-local"
+    },
+    "38826": {
+      "title": "날씨의 아이",
+      "aliases": [],
+      "query": "Tenki no Ko",
+      "source": "existing-local"
+    },
+    "38883": {
+      "title": "하이큐!! TO THE TOP",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "39491": {
+      "title": "사이코패스 3",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "39535": {
+      "title": "무직전생",
+      "aliases": [],
+      "query": "Mushoku Tensei",
+      "source": "existing-local"
+    },
+    "39547": {
+      "title": "역시 내 청춘 러브코메디는 잘못됐다. 완",
+      "aliases": [],
+      "source": "existing-local"
+    },
+    "39551": {
+      "title": "전생했더니 슬라임이었던 건에 대하여 2기",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "39597": {
+      "title": "소드 아트 온라인 앨리시제이션 War of Underworld",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "39617": {
+      "title": "약속의 네버랜드 2기",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "39701": {
+      "title": "일곱 개의 대죄 신들의 역린",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "39940": {
+      "title": "식극의 소마 네 번째 접시",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "40028": {
+      "title": "진격의 거인 더 파이널 시즌 Part 1",
+      "aliases": [],
+      "source": "existing-local"
+    },
+    "40456": {
+      "title": "극장판 귀멸의 칼날 무한열차편",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "40591": {
+      "title": "카구야 님은 고백받고 싶어 2기",
+      "aliases": [],
+      "source": "existing-local"
+    },
+    "40664": {
+      "title": "무직전생 이세계에 갔으면 최선을 다한다 2쿨",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "40748": {
+      "title": "주술회전",
+      "aliases": [],
+      "query": "Jujutsu Kaisen",
+      "source": "existing-local"
+    },
+    "40776": {
+      "title": "하이큐!! TO THE TOP 2쿨",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "40834": {
+      "title": "왕의 랭킹",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "40852": {
+      "title": "닥터 스톤 스톤 워즈",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "40902": {
+      "title": "식극의 소마 다섯 번째 접시",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "41084": {
+      "title": "메이드 인 어비스 열일의 황금향",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "41109": {
+      "title": "로그 호라이즌 원탁붕괴",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "41457": {
+      "title": "86 -에이티식스-",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "41461": {
+      "title": "데이트 어 라이브 IV",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "41487": {
+      "title": "전생했더니 슬라임이었던 건에 대하여 2기 2쿨",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "41488": {
+      "title": "전생슬라임 일기",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "41491": {
+      "title": "일곱 개의 대죄 분노의 심판",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "41587": {
+      "title": "나의 히어로 아카데미아 5기",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "42203": {
+      "title": "Re:제로부터 시작하는 이세계 생활 2기 2쿨",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "43608": {
+      "title": "카구야 님은 고백받고 싶어 -울트라 로맨틱-",
+      "aliases": [],
+      "source": "existing-local"
+    },
+    "44511": {
+      "title": "체인소 맨",
+      "aliases": [],
+      "query": "Chainsaw Man",
+      "source": "existing-local"
+    },
+    "47194": {
+      "title": "서머타임 렌더",
+      "aliases": [],
+      "query": "Summertime Render",
+      "source": "existing-local"
+    },
+    "47778": {
+      "title": "귀멸의 칼날 환락의 거리편",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "47917": {
+      "title": "봇치 더 록",
+      "aliases": [],
+      "query": "Bocchi the Rock",
+      "source": "existing-local"
+    },
+    "48316": {
+      "title": "어둠의 실력자가 되고 싶어서",
+      "aliases": [],
+      "query": "Kage no Jitsuryokusha ni Naritakute",
+      "source": "existing-local"
+    },
+    "48413": {
+      "title": "알바 뛰는 마왕님!!",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "48549": {
+      "title": "닥터 스톤 뉴 월드",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "48561": {
+      "title": "극장판 주술회전 0",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "48569": {
+      "title": "86 -에이티식스- 2쿨",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "48583": {
+      "title": "진격의 거인 더 파이널 시즌 Part 2",
+      "aliases": [],
+      "source": "existing-local"
+    },
+    "48736": {
+      "title": "그 비스크 돌은 사랑을 한다",
+      "aliases": [
+        "비스크 돌"
+      ],
+      "query": "Sono Bisque Doll wa Koi wo Suru",
+      "source": "existing-local"
+    },
+    "48895": {
+      "title": "오버로드 IV",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "49220": {
+      "title": "이세계 삼촌",
+      "aliases": [],
+      "query": "Isekai Ojisan",
+      "source": "existing-local"
+    },
+    "49387": {
+      "title": "빈란드 사가 2기",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "49877": {
+      "title": "극장판 전생했더니 슬라임이었던 건에 대하여 홍련의 인연편",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "49918": {
+      "title": "나의 히어로 아카데미아 6기",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "49926": {
+      "title": "귀멸의 칼날 무한열차편",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "50172": {
+      "title": "모브사이코 100 3기",
+      "aliases": [],
+      "source": "existing-local"
+    },
+    "50265": {
+      "title": "스파이 패밀리",
+      "aliases": [],
+      "query": "Spy x Family",
+      "source": "existing-local"
+    },
+    "50594": {
+      "title": "스즈메의 문단속",
+      "aliases": [],
+      "query": "Suzume no Tojimari",
+      "source": "existing-local"
+    },
+    "50602": {
+      "title": "스파이 패밀리 2쿨",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "51009": {
+      "title": "주술회전 2기",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "51019": {
+      "title": "귀멸의 칼날 도공 마을편",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "51179": {
+      "title": "무직전생 II",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "51535": {
+      "title": "진격의 거인 완결편",
+      "aliases": [],
+      "source": "existing-local"
+    },
+    "52034": {
+      "title": "최애의 아이",
+      "aliases": [],
+      "query": "Oshi no Ko",
+      "source": "existing-local"
+    },
+    "52196": {
+      "title": "데이트 어 라이브 V",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "52211": {
+      "title": "마슐",
+      "aliases": [],
+      "query": "Mashle",
+      "source": "existing-local"
+    },
+    "52299": {
+      "title": "나 혼자만 레벨업",
+      "aliases": [
+        "나혼렙"
+      ],
+      "query": "Solo Leveling",
+      "source": "existing-local"
+    },
+    "52588": {
+      "title": "괴수 8호",
+      "aliases": [],
+      "query": "Kaijuu 8-gou",
+      "source": "existing-local"
+    },
+    "52701": {
+      "title": "던전밥",
+      "aliases": [],
+      "query": "Dungeon Meshi",
+      "source": "existing-local"
+    },
+    "52807": {
+      "title": "원펀맨 3기",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "52991": {
+      "title": "장송의 프리렌",
+      "aliases": [
+        "프리렌"
+      ],
+      "query": "Sousou no Frieren",
+      "source": "existing-local"
+    },
+    "53126": {
+      "title": "카구야 님은 고백받고 싶어 -첫 키스는 끝나지 않아-",
+      "aliases": [],
+      "source": "existing-local"
+    },
+    "53446": {
+      "title": "터무니없는 스킬로 이세계 방랑 밥",
+      "aliases": [],
+      "query": "Tondemo Skill de Isekai Hourou Meshi",
+      "source": "existing-local"
+    },
+    "53580": {
+      "title": "전생했더니 슬라임이었던 건에 대하여 3기",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "53887": {
+      "title": "마슐 신각자 후보 선발 시험 편",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "54492": {
+      "title": "약사의 혼잣말",
+      "aliases": [],
+      "query": "Kusuriya no Hitorigoto",
+      "source": "existing-local"
+    },
+    "54744": {
+      "title": "가끔씩 툭하고 러시아어로 부끄러워하는 옆자리의 아랴 양",
+      "aliases": [
+        "아랴 양"
+      ],
+      "query": "Tokidoki Bosotto Russia-go de Dereru Tonari no Alya-san",
+      "source": "existing-local"
+    },
+    "54789": {
+      "title": "나의 히어로 아카데미아 7기",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "54857": {
+      "title": "Re:제로부터 시작하는 이세계 생활 3기",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "55644": {
+      "title": "닥터 스톤 뉴 월드 2쿨",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "55701": {
+      "title": "귀멸의 칼날 합동 강화 훈련편",
+      "aliases": [],
+      "source": "manual-seed",
+      "verified": false
+    },
+    "57334": {
+      "title": "단다단",
+      "aliases": [],
+      "query": "Dandadan",
+      "source": "existing-local"
+    },
+    "58567": {
+      "title": "나 혼자만 레벨업 2기",
+      "aliases": [],
+      "source": "existing-local"
+    }
+  }
+}
